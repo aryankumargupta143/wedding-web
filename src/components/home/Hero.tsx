@@ -16,12 +16,10 @@ export default function Hero() {
     offset: ["start start", "end start"],
   });
 
-  const y1 = useTransform(scrollYProgress, [0, 1], ["0%", "30%"]);
-  const y2 = useTransform(scrollYProgress, [0, 1], ["0%", "60%"]);
-  const y3 = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
-  const opacity = useTransform(scrollYProgress, [0, 0.7], [1, 0]);
-  const scale = useTransform(scrollYProgress, [0, 1], [1.05, 1.2]);
-  const rotate = useTransform(scrollYProgress, [0, 1], [0, 8]);
+  const y1 = useTransform(scrollYProgress, [0, 1], ["0%", "25%"]);
+  const y2 = useTransform(scrollYProgress, [0, 1], ["0%", "45%"]);
+  const opacity = useTransform(scrollYProgress, [0, 0.6], [1, 0]);
+  const scale = useTransform(scrollYProgress, [0, 1], [1, 1.06]);
 
   return (
     <section
@@ -48,33 +46,27 @@ export default function Hero() {
         <div className="absolute inset-x-0 bottom-0 h-[55%] bg-[url('https://images.unsplash.com/photo-1610030469983-98e550d6193c?ixlib=rb-4.0.3&auto=format&fit=crop&w=2400&q=80')] bg-cover bg-bottom mix-blend-screen opacity-40" />
       </motion.div>
 
-      {/* Layer 3: Petals + sparkles */}
-      <motion.div
+      {/* Layer 3: CSS-only sparkles — no JS animation loops */}
+      <div
         aria-hidden
-        style={{ y: y3 }}
         className="absolute inset-0"
+        style={{ contain: "layout style" }}
       >
-        {Array.from({ length: 40 }).map((_, i) => (
-          <motion.span
+        {Array.from({ length: 12 }).map((_, i) => (
+          <span
             key={i}
             className="absolute h-1.5 w-1.5 rounded-full bg-champagne-300"
             style={{
               left: `${(i * 83) % 100}%`,
               top: `${(i * 41) % 100}%`,
               boxShadow: "0 0 16px rgba(245,230,200,0.9)",
-            }}
-            animate={{
-              opacity: [0.2, 1, 0.2],
-              scale: [1, 1.6, 1],
-            }}
-            transition={{
-              duration: 3 + (i % 5),
-              repeat: Infinity,
-              delay: (i % 7) * 0.4,
+              animation: `pulse-gold ${3 + (i % 4)}s ease-in-out infinite`,
+              animationDelay: `${(i % 7) * 0.4}s`,
+              willChange: "opacity",
             }}
           />
         ))}
-      </motion.div>
+      </div>
 
       {/* Vignette */}
       <div className="absolute inset-0 bg-gradient-to-b from-elegantblack-900/40 via-transparent to-elegantblack-900/85" />
@@ -243,16 +235,15 @@ export default function Hero() {
         </motion.div>
       </motion.div>
 
-      {/* Decorative rotating mandala */}
-      <motion.div
+      {/* Decorative rotating mandala — CSS only, compositor thread */}
+      <div
         aria-hidden
-        style={{ rotate }}
-        className="pointer-events-none absolute -bottom-40 right-0 h-[40rem] w-[40rem] rounded-full border border-champagne-300/10 opacity-20"
+        className="pointer-events-none absolute -bottom-40 right-0 h-[40rem] w-[40rem] rounded-full border border-champagne-300/10 opacity-20 rotate-slow"
       >
         <div className="absolute inset-12 rounded-full border border-champagne-300/15" />
         <div className="absolute inset-24 rounded-full border border-champagne-300/20" />
         <div className="absolute inset-40 rounded-full border border-champagne-300/25" />
-      </motion.div>
+      </div>
     </section>
   );
 }

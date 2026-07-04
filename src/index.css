@@ -151,17 +151,19 @@ html.lenis body {
 
 /* === Glassmorphism === */
 .glass {
-  background: rgba(253, 252, 249, 0.45);
-  backdrop-filter: blur(20px) saturate(160%);
-  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  background: rgba(253, 252, 249, 0.55);
+  backdrop-filter: blur(10px) saturate(140%);
+  -webkit-backdrop-filter: blur(10px) saturate(140%);
   border: 1px solid rgba(217, 184, 122, 0.25);
+  transform: translateZ(0);
 }
 
 .glass-dark {
-  background: rgba(28, 23, 20, 0.55);
-  backdrop-filter: blur(24px) saturate(170%);
-  -webkit-backdrop-filter: blur(24px) saturate(170%);
+  background: rgba(28, 23, 20, 0.65);
+  backdrop-filter: blur(12px) saturate(150%);
+  -webkit-backdrop-filter: blur(12px) saturate(150%);
   border: 1px solid rgba(217, 184, 122, 0.18);
+  transform: translateZ(0);
 }
 
 /* === Decorative line ornaments === */
@@ -233,6 +235,8 @@ html.lenis body {
 
 .rotate-slow {
   animation: rotate-slow 40s linear infinite;
+  will-change: transform;
+  transform: translateZ(0);
 }
 
 /* === Floating petals === */
@@ -255,6 +259,8 @@ html.lenis body {
 
 .float-petal {
   animation: float-petal linear infinite;
+  will-change: transform, opacity;
+  transform: translateZ(0);
 }
 
 /* === Glow === */

@@ -34,7 +34,7 @@ import Contact from "./pages/Contact";
 function AppShell() {
   const location = useLocation();
   return (
-    <div className="relative min-h-screen overflow-hidden bg-ivory-50 text-elegantblack-900">
+    <div className="relative min-h-screen bg-ivory-50 text-elegantblack-900">
       <FloatingPetals />
       <CustomCursor />
       <ScrollProgress />

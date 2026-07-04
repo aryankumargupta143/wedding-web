@@ -15,11 +15,12 @@ export function LenisProvider({ children }: { children: React.ReactNode }) {
     if (reduceMotion) return;
 
     const lenis = new Lenis({
-      duration: 1.2,
+      duration: 0.8,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
       smoothWheel: true,
-      wheelMultiplier: 1,
-      touchMultiplier: 1.4,
+      wheelMultiplier: 1.2,
+      touchMultiplier: 2,
+      lerp: 0.1,
     });
 
     let rafId: number;

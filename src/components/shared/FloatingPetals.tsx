@@ -2,7 +2,7 @@ import { useMemo } from "react";
 
 /**
  * Floating flower petals and glowing particles layered behind content.
- * Uses random offsets and staggered timing for organic movement.
+ * Optimized: reduced element count and GPU-isolated with will-change + contain.
  */
 type PetalVariant = "rose" | "gold" | "sparkle";
 
@@ -24,17 +24,17 @@ function petal(variant: PetalVariant, id: number): PetalDef {
     id,
     left: `${rand(1)}%`,
     delay: (rand(2) / 100) * 18,
-    duration: 18 + (rand(3) % 22),
+    duration: 22 + (rand(3) % 18),
     size: 6 + (seed % 14),
     rotate: seed % 360,
     variant,
-    opacity: 0.45 + (seed % 50) / 100,
+    opacity: 0.35 + (seed % 40) / 100,
   };
 }
 
 export default function FloatingPetals({
-  density = 38,
-  sparkles = 24,
+  density = 22,
+  sparkles = 14,
 }: {
   density?: number;
   sparkles?: number;
@@ -56,6 +56,7 @@ export default function FloatingPetals({
     <div
       aria-hidden
       className="pointer-events-none fixed inset-0 z-[5] overflow-hidden"
+      style={{ contain: "strict" }}
     >
       {petals.map((p) => (
         <span
@@ -70,6 +71,7 @@ export default function FloatingPetals({
             animationDuration: `${p.duration}s`,
             animationDelay: `${p.delay}s`,
             transform: `rotate(${p.rotate}deg)`,
+            willChange: "transform",
             background:
               p.variant === "rose"
                 ? "radial-gradient(circle at 30% 30%, #f0b8a9 0%, #c97f6a 70%, transparent 75%)"
@@ -93,8 +95,8 @@ export default function FloatingPetals({
         </span>
       ))}
 
-      {/* Glow orbs */}
-      <div className="absolute inset-0">
+      {/* Glow orbs — minimal count for performance */}
+      <div className="absolute inset-0" style={{ contain: "layout" }}>
         {stars.map((s) => (
           <span
             key={`s-${s.id}`}
@@ -104,13 +106,14 @@ export default function FloatingPetals({
               top: `${(s.id * 73) % 100}%`,
               width: 4 + (s.id % 4),
               height: 4 + (s.id % 4),
-              opacity: s.opacity * 0.6,
-              animationDuration: `${4 + (s.id % 6)}s`,
+              opacity: s.opacity * 0.5,
+              animationDuration: `${5 + (s.id % 6)}s`,
               animationDelay: `${s.delay}s`,
               background:
                 "radial-gradient(circle, rgba(255,235,180,1), rgba(217,184,122,0))",
               borderRadius: "999px",
               filter: "blur(0.5px)",
+              willChange: "opacity",
             }}
           />
         ))}
