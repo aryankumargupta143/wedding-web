@@ -77,7 +77,7 @@ function IntroSection() {
             <p className="font-display text-[11px] uppercase tracking-[0.5em] text-burgundy-600">
               Welcome to the celebration
             </p>
-            <h3 className="mt-3 font-romantic text-6xl leading-[1] text-gradient-gold md:text-7xl">
+            <h3 className="mt-3 font-romantic text-5xl leading-[1] text-gradient-gold sm:text-6xl md:text-7xl">
               A love written in stardust
             </h3>
             <p className="mt-6 font-display text-lg italic leading-relaxed text-elegantblack-700/80">
@@ -238,7 +238,7 @@ function CouplePreview() {
                     src={p.image}
                     alt={p.name}
                     loading="lazy"
-                    className="h-[34rem] w-full object-cover transition-transform duration-[1500ms] group-hover:scale-110"
+                    className="h-[24rem] w-full object-cover transition-transform duration-[1500ms] group-hover:scale-110 sm:h-[34rem]"
                   />
                 </div>
                 <div className="mt-6 flex items-end justify-between px-4 pb-2">
@@ -285,7 +285,7 @@ function RSVPSection() {
             <p className="font-display text-[11px] uppercase tracking-[0.5em] text-champagne-300">
               Join us, in person
             </p>
-            <h3 className="mt-3 font-romantic text-6xl leading-[1] text-champagne-100 md:text-8xl">
+            <h3 className="mt-3 font-romantic text-5xl leading-[1] text-champagne-100 sm:text-6xl md:text-8xl">
               We can't imagine<br />
               <span className="text-gradient-gold">without you</span>
             </h3>
@@ -318,7 +318,7 @@ function RSVPSection() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.9 }}
               viewport={{ once: true }}
-              className="glass-dark rounded-3xl p-8 md:p-10"
+              className="glass-dark rounded-3xl p-6 sm:p-8 md:p-10"
             >
               <p className="font-display text-[11px] uppercase tracking-[0.4em] text-champagne-300">
                 The Occasion

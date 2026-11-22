@@ -41,28 +41,28 @@ export default function Venue() {
                 src="https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=2000&q=80"
                 alt={VENUE.name}
                 loading="lazy"
-                className="h-[36rem] w-full object-cover"
+                className="h-64 w-full object-cover sm:h-[36rem]"
               />
             </div>
-            <div className="grid gap-8 p-8 md:grid-cols-12 md:p-12">
+            <div className="grid gap-8 p-6 sm:p-8 md:grid-cols-12 md:p-12">
               <div className="md:col-span-7">
                 <p className="font-display text-[11px] uppercase tracking-[0.4em] text-burgundy-600">
                   The Setting
                 </p>
-                <h3 className="mt-2 font-romantic text-5xl text-burgundy-800 md:text-6xl">
+                <h3 className="mt-2 font-romantic text-4xl text-burgundy-800 sm:text-5xl md:text-6xl">
                   A palace by the lake
                 </h3>
                 <p className="mt-6 font-display text-base italic leading-relaxed text-elegantblack-700/80">
                   {VENUE.description}
                 </p>
-                <div className="mt-8 flex items-center gap-6">
-                  <span className="rounded-full border border-champagne-500/40 bg-champagne-500/10 px-4 py-1.5 font-display text-[10px] uppercase tracking-[0.3em] text-burgundy-700">
+                <div className="mt-8 flex flex-wrap items-center gap-2 sm:gap-6">
+                  <span className="rounded-full border border-champagne-500/40 bg-champagne-500/10 px-3 py-1.5 font-display text-[9px] uppercase tracking-[0.2em] text-burgundy-700 sm:px-4 sm:text-[10px] sm:tracking-[0.3em]">
                     Heritage Property
                   </span>
-                  <span className="rounded-full border border-champagne-500/40 bg-champagne-500/10 px-4 py-1.5 font-display text-[10px] uppercase tracking-[0.3em] text-burgundy-700">
+                  <span className="rounded-full border border-champagne-500/40 bg-champagne-500/10 px-3 py-1.5 font-display text-[9px] uppercase tracking-[0.2em] text-burgundy-700 sm:px-4 sm:text-[10px] sm:tracking-[0.3em]">
                     Lakefront
                   </span>
-                  <span className="rounded-full border border-champagne-500/40 bg-champagne-500/10 px-4 py-1.5 font-display text-[10px] uppercase tracking-[0.3em] text-burgundy-700">
+                  <span className="rounded-full border border-champagne-500/40 bg-champagne-500/10 px-3 py-1.5 font-display text-[9px] uppercase tracking-[0.2em] text-burgundy-700 sm:px-4 sm:text-[10px] sm:tracking-[0.3em]">
                     Royal Courtyards
                   </span>
                 </div>
@@ -147,7 +147,7 @@ export default function Venue() {
                 <iframe
                   title={`${VENUE.name} map`}
                   src={`https://www.openstreetmap.org/export/embed.html?bbox=73.66%2C24.57%2C73.71%2C24.61&layer=mapnik&marker=${VENUE.lat}%2C${VENUE.lng}`}
-                  className="h-[34rem] w-full"
+                  className="h-72 w-full sm:h-[34rem]"
                   loading="lazy"
                   style={{ border: 0 }}
                 />

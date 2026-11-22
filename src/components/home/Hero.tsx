@@ -73,14 +73,14 @@ export default function Hero() {
 
       <motion.div
         style={{ opacity }}
-        className="relative z-10 mx-auto flex w-full max-w-7xl flex-col items-center px-6 text-center"
+        className="relative z-10 mx-auto flex w-full max-w-7xl flex-col items-center px-6 pb-16 pt-28 text-center sm:pb-0 sm:pt-0"
       >
         {/* Top eyebrow */}
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 2.6, duration: 0.9 }}
-          className="mb-8 flex items-center gap-4"
+          className="mb-6 flex items-center gap-4 sm:mb-8"
         >
           <span className="h-px w-12 bg-champagne-300/60" />
           <p className="font-display text-[10px] uppercase tracking-[0.6em] text-champagne-200/80">
@@ -94,7 +94,7 @@ export default function Hero() {
           initial={{ opacity: 0, scale: 0.85 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ delay: 2.7, duration: 1 }}
-          className="relative mb-8 flex h-28 w-28 items-center justify-center rounded-full border border-champagne-300/20 bg-burgundy-700/30 backdrop-blur-md"
+          className="relative mb-6 flex h-20 w-20 items-center justify-center rounded-full border border-champagne-300/20 bg-burgundy-700/30 backdrop-blur-md sm:mb-8 sm:h-28 sm:w-28"
           style={{ boxShadow: "0 0 60px rgba(245,230,200,0.18)" }}
         >
           <Heart size={20} className="text-champagne-200" fill="currentColor" />
@@ -116,7 +116,7 @@ export default function Hero() {
         </motion.p>
 
         {/* Couple names */}
-        <div className="mt-6 flex flex-col items-center gap-4 md:flex-row md:gap-10">
+        <div className="mt-4 flex flex-col items-center gap-2 sm:mt-6 sm:gap-4 md:flex-row md:gap-10">
           <motion.span
             initial={{ opacity: 0, x: -60, rotate: -3 }}
             animate={{ opacity: 1, x: 0, rotate: -2 }}
@@ -163,7 +163,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 12 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 3.6, duration: 0.7 }}
-          className="mt-10 flex flex-wrap items-center justify-center gap-4 rounded-full border border-champagne-300/30 bg-elegantblack-900/40 px-6 py-2.5 backdrop-blur-md text-white"
+          className="mt-8 flex flex-wrap items-center justify-center gap-x-3 gap-y-1.5 rounded-full border border-champagne-300/30 bg-elegantblack-900/40 px-5 py-2.5 text-white backdrop-blur-md sm:mt-10 sm:gap-4 sm:px-6"
         >
           <span className="font-display text-[11px] uppercase tracking-[0.4em] text-champagne-200">
             {VENUE.city}
@@ -183,7 +183,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 3.8, duration: 0.9 }}
-          className="mt-12"
+          className="mt-9 w-full max-w-sm sm:mt-12 sm:max-w-none"
         >
           <Countdown size="lg" variant="glass" />
         </motion.div>
@@ -193,8 +193,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 4, duration: 0.8 }}
-          className="mt-12 flex flex-wrap items-center justify-center gap-4"
-        >
+                    className="mt-9 flex flex-wrap items-center justify-center gap-3 sm:mt-12 sm:gap-4">
           <Link
             to="/rsvp"
             className="group relative inline-flex items-center gap-3 overflow-hidden rounded-full bg-gradient-to-r from-champagne-500 via-rosegold-400 to-burgundy-600 px-9 py-4 font-display text-xs uppercase tracking-[0.4em] text-burgundy-900 transition-all hover:shadow-[0_20px_50px_-15px_rgba(217,184,122,0.6)]"
@@ -220,7 +219,7 @@ export default function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 4.4, duration: 0.8 }}
-          className="absolute bottom-10 left-1/2 -translate-x-1/2"
+          className="absolute bottom-10 left-1/2 hidden -translate-x-1/2 sm:block"
         >
           <motion.div
             animate={{ y: [0, 8, 0] }}

@@ -35,7 +35,7 @@ export default function OurStory() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.1 }}
             viewport={{ once: true, margin: "-10%" }}
-            className="glass mt-16 rounded-[2rem] p-10 md:p-14"
+            className="glass mt-14 rounded-3xl p-6 sm:mt-16 sm:rounded-[2rem] sm:p-10 md:p-14"
             style={{
               boxShadow:
                 "0 30px 80px -30px rgba(139,44,68,0.25), inset 0 1px 0 rgba(255,255,255,0.7)",
@@ -53,9 +53,9 @@ export default function OurStory() {
               meant to be."
             </p>
 
-            <div className="mt-10 flex items-end justify-between">
+              <div className="mt-8 flex flex-wrap items-end justify-between gap-6 sm:mt-10">
               <div>
-                <p className="font-romantic text-5xl text-burgundy-700">
+                <p className="font-romantic text-4xl text-burgundy-700 sm:text-5xl">
                   {COUPLE.monogram}
                 </p>
                 <p className="mt-2 font-display text-xs uppercase tracking-[0.4em] text-burgundy-500">

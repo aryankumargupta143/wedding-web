@@ -145,7 +145,7 @@ export default function Wishes() {
                   animate={{ opacity: 1, y: 0, scale: 1 }}
                   exit={{ opacity: 0, scale: 0.96 }}
                   transition={{ duration: 0.6 }}
-                  className="group relative overflow-hidden rounded-3xl bg-white p-8 shadow-lg transition hover:-translate-y-1 hover:shadow-2xl"
+                  className="group relative overflow-hidden rounded-3xl bg-white p-6 shadow-lg transition hover:-translate-y-1 hover:shadow-2xl sm:p-8"
                 >
                   <div className="absolute -right-12 -top-12 h-40 w-40 rounded-full bg-champagne-500/20 blur-2xl transition group-hover:bg-rosegold-400/30" />
                   <div className="relative">
@@ -204,7 +204,7 @@ export default function Wishes() {
                 exit={{ opacity: 0, height: 0 }}
                 transition={{ duration: 0.5 }}
                 onSubmit={submit}
-                className="glass mt-10 mx-auto max-w-2xl overflow-hidden rounded-3xl bg-white p-8 md:p-10"
+                className="glass mt-10 mx-auto max-w-2xl overflow-hidden rounded-3xl bg-white p-6 sm:p-8 md:p-10"
               >
                 <div className="grid gap-4 md:grid-cols-2">
                   <Field label="Your name">

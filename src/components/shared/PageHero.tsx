@@ -67,11 +67,11 @@ export default function PageHero({
             align === "center" ? "justify-center" : "justify-start"
           )}
         >
-          <span className="h-px w-12 bg-champagne-300/60" />
-          <p className={cn("font-display text-[11px] uppercase tracking-[0.5em]", eyebrowColor)}>
+          <span className="hidden h-px w-12 bg-champagne-300/60 sm:block" />
+          <p className={cn("font-display text-[10px] uppercase tracking-[0.3em] sm:text-[11px] sm:tracking-[0.5em]", eyebrowColor)}>
             {eyebrow}
           </p>
-          <span className="h-px w-12 bg-champagne-300/60" />
+          <span className="hidden h-px w-12 bg-champagne-300/60 sm:block" />
         </motion.div>
 
         <motion.h1
@@ -80,7 +80,9 @@ export default function PageHero({
           transition={{ delay: 2.5, duration: 1, ease: [0.23, 1, 0.32, 1] }}
           className={cn(
             "font-romantic leading-[0.95] text-gradient-gold",
-            align === "center" ? "text-7xl md:text-9xl" : "text-6xl md:text-8xl",
+            align === "center"
+              ? "text-5xl sm:text-7xl md:text-9xl"
+              : "text-4xl sm:text-6xl md:text-8xl",
             textColor
           )}
         >

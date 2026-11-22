@@ -76,6 +76,25 @@ export default function Navbar() {
             </div>
           </Link> */}
 
+          {/* Compact brand — mobile only */}
+          <Link
+            to="/"
+            className="group flex items-center gap-2 lg:hidden"
+            aria-label="A Royal Celebration — home"
+          >
+            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-champagne-500 via-rosegold-400 to-burgundy-600 text-champagne-100 shadow-lg">
+              <Heart size={14} fill="currentColor" />
+            </span>
+            <span
+              className={cn(
+                "font-romantic text-2xl leading-none transition-colors",
+                scrolled ? "text-burgundy-700" : "text-champagne-100"
+              )}
+            >
+              {COUPLE.monogram}
+            </span>
+          </Link>
+
           <nav className="hidden items-center gap-1 lg:flex">
             {NAV_ITEMS.map((item, i) => {
               const isActive = pathname === item.path;
@@ -155,9 +174,9 @@ export default function Navbar() {
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ duration: 0.5, ease: [0.23, 1, 0.32, 1] }}
-              className="absolute right-0 top-0 flex h-full w-80 max-w-[88%] flex-col bg-gradient-to-b from-burgundy-800 via-burgundy-700 to-elegantblack-900 p-8 text-champagne-100"
+              className="absolute right-0 top-0 flex h-full w-80 max-w-[88%] flex-col overflow-y-auto overscroll-contain bg-gradient-to-b from-burgundy-800 via-burgundy-700 to-elegantblack-900 p-6 text-champagne-100 sm:p-8"
             >
-              <div className="mb-10 flex items-center justify-between">
+              <div className="mb-8 flex items-center justify-between">
                 <div>
                   <p className="font-romantic text-3xl text-champagne-300">
                     {COUPLE.monogram}
@@ -187,7 +206,7 @@ export default function Navbar() {
                       to={item.path}
                       onClick={() => setOpen(false)}
                       className={cn(
-                        "group flex items-center justify-between border-b border-champagne-300/10 py-4 font-display text-sm uppercase tracking-[0.3em]",
+                        "group flex items-center justify-between border-b border-champagne-300/10 py-3.5 font-display text-[13px] uppercase tracking-[0.25em] sm:py-4 sm:text-sm sm:tracking-[0.3em]",
                         pathname === item.path
                           ? "text-champagne-200"
                           : "text-champagne-100/70 hover:text-champagne-200"

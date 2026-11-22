@@ -148,7 +148,7 @@ export default function Contact() {
               <p className="font-display text-[11px] uppercase tracking-[0.4em] text-burgundy-600">
                 Send a message
               </p>
-              <h3 className="mt-2 font-romantic text-5xl text-burgundy-800">
+              <h3 className="mt-2 font-romantic text-4xl text-burgundy-800 sm:text-5xl">
                 We'd love to hear from you
               </h3>
 
@@ -267,7 +267,7 @@ export default function Contact() {
           <p className="mt-6 font-display text-[11px] uppercase tracking-[0.5em] text-burgundy-600">
             Mark your calendar
           </p>
-          <h3 className="mt-3 font-romantic text-7xl leading-none text-burgundy-800 md:text-9xl">
+          <h3 className="mt-3 font-romantic text-5xl leading-none text-burgundy-800 sm:text-7xl md:text-9xl">
             {VENUE.city}
           </h3>
           <p className="mt-4 font-display text-xl italic text-elegantblack-700/80">

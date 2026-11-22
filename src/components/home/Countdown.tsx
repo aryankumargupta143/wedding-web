@@ -36,14 +36,16 @@ export default function Countdown({ size = "lg", variant = "glass" }: CountdownP
       : "border-champagne-500/40 text-champagne-100 bg-burgundy-800/65 backdrop-blur-md";
 
   return (
-    <div className="grid grid-cols-4 gap-3 sm:gap-5">
+    <div className="grid w-full grid-cols-4 gap-1.5 sm:w-auto sm:gap-5">
       {values.map((v, i) => {
         const digits = pad(v);
         return (
           <div key={i} className="text-center">
             <div
               className={`glass relative flex items-center justify-center overflow-hidden rounded-2xl border ${cell} ${
-                isSmall ? "h-16 w-16 sm:h-20 sm:w-20" : "h-20 w-20 sm:h-28 sm:w-28"
+                isSmall
+                  ? "h-12 w-12 sm:h-20 sm:w-20"
+                  : "h-14 w-14 sm:h-28 sm:w-28"
               }`}
               style={{
                 boxShadow:
@@ -55,7 +57,7 @@ export default function Countdown({ size = "lg", variant = "glass" }: CountdownP
               <div className="absolute inset-x-0 top-1/2 h-px bg-current opacity-10" />
               <span
                 className={`flex ${isSmall ? "gap-0.5" : "gap-1"} font-serif tabular-nums ${
-                  isSmall ? "text-xl sm:text-2xl" : "text-3xl sm:text-5xl"
+                  isSmall ? "text-lg sm:text-2xl" : "text-2xl sm:text-5xl"
                 }`}
               >
                 {digits.map((d, j) => (
@@ -72,7 +74,7 @@ export default function Countdown({ size = "lg", variant = "glass" }: CountdownP
               </span>
             </div>
             <p
-              className={`mt-3 font-display uppercase tracking-[0.2em] ${
+              className={`mt-2 font-display uppercase tracking-[0.15em] sm:mt-3 sm:tracking-[0.2em] ${
                 isSmall ? "text-[9px]" : "text-[10px]"
               } ${variant === "minimal" ? "text-burgundy-600" : "text-champagne-200"}`}
             >

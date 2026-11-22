@@ -70,7 +70,7 @@ export default function BrideGroom() {
                 whileInView={{ opacity: 1, y: 0 }}
                 transition={{ duration: 1, delay: i * 0.15 }}
                 viewport={{ once: true, margin: "-10%" }}
-                className="glass-dark rounded-3xl p-10"
+                className="glass-dark rounded-3xl p-6 sm:p-10"
               >
                 <p className="font-display text-[11px] uppercase tracking-[0.4em] text-champagne-300">
                   What {p.data.first} says about {p.partner}
@@ -217,7 +217,7 @@ function ProfileSection({
               <img
                 src={profile.portrait}
                 alt={profile.data.full}
-                className="h-[40rem] w-full object-cover transition-transform duration-[1500ms] hover:scale-110"
+                className="h-[26rem] w-full object-cover transition-transform duration-[1500ms] hover:scale-110 sm:h-[40rem]"
                 loading="lazy"
               />
             </div>
@@ -249,7 +249,7 @@ function ProfileSection({
               backgroundSize: "200% 200%",
             }}
           >
-            <span className="text-7xl md:text-[7.5rem]">{profile.data.first}</span>
+            <span className="text-6xl sm:text-7xl md:text-[7.5rem]">{profile.data.first}</span>
             <span className="block font-display text-2xl italic text-elegantblack-700/80 md:text-3xl">
               {profile.data.last}
             </span>
@@ -295,8 +295,8 @@ function ProfileSection({
           </div>
 
           {/* Decorative signature */}
-          <div className="mt-12 flex items-end justify-between border-t border-champagne-500/30 pt-8">
-            <p className="font-romantic text-5xl text-burgundy-600">
+          <div className="mt-10 flex flex-wrap items-end justify-between gap-4 border-t border-champagne-500/30 pt-8 sm:mt-12">
+            <p className="font-romantic text-4xl text-burgundy-600 sm:text-5xl">
               With love, {profile.data.first}
             </p>
             <span

@@ -73,7 +73,7 @@ export default function MusicPlayer() {
   };
 
   return (
-    <div ref={playerRef} className="fixed bottom-6 right-6 z-[80]">
+    <div ref={playerRef} className="fixed bottom-5 right-4 z-[80] sm:bottom-6 sm:right-6">
       <AnimatePresence>
         {isOpen && (
           <motion.div
@@ -81,10 +81,10 @@ export default function MusicPlayer() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: 20, scale: 0.96 }}
             transition={{ duration: 0.4, ease: [0.23, 1, 0.32, 1] }}
-            className="glass mb-3 flex items-center gap-3 rounded-full px-4 py-2"
+            className="glass mb-3 flex max-w-[70vw] items-center gap-2 rounded-full px-3 py-2 sm:max-w-none sm:gap-3 sm:px-4"
           >
             <Music size={14} className="text-burgundy-600" />
-            <p className="font-display text-xs uppercase tracking-[0.25em] text-elegantblack-800">
+            <p className="truncate font-display text-[10px] uppercase tracking-[0.2em] text-elegantblack-800 sm:text-xs sm:tracking-[0.25em]">
               Romantic Suite
             </p>
             <button
@@ -104,7 +104,7 @@ export default function MusicPlayer() {
         onMouseLeave={() => setIsOpen(false)}
         whileTap={{ scale: 0.94 }}
         whileHover={{ scale: 1.05 }}
-        className="group relative flex h-14 w-14 items-center justify-center rounded-full bg-burgundy-700 text-champagne-300 glow-burgundy shadow-2xl transition-shadow hover:glow-rosegold"
+        className="group relative flex h-12 w-12 items-center justify-center rounded-full bg-burgundy-700 text-champagne-300 glow-burgundy shadow-2xl transition-shadow hover:glow-rosegold sm:h-14 sm:w-14"
         style={{
           boxShadow:
             "0 12px 40px -10px rgba(77,18,35,0.6), inset 0 1px 0 rgba(245,230,200,0.2)",

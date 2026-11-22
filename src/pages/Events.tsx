@@ -155,7 +155,7 @@ function EventCard({
       whileInView={{ opacity: 1, y: 0 }}
       transition={{ duration: 1, ease: [0.23, 1, 0.32, 1] }}
       viewport={{ once: true, margin: "-10%" }}
-      className={`group relative grid gap-0 overflow-hidden rounded-[3rem] bg-white shadow-2xl md:grid-cols-12`}
+      className={`group relative grid gap-0 overflow-hidden rounded-3xl bg-white shadow-2xl sm:rounded-[3rem] md:grid-cols-12`}
     >
       {/* Image */}
       <div
@@ -168,10 +168,9 @@ function EventCard({
           src={event.image}
           alt={event.name}
           loading="lazy"
-          className="h-full w-full object-cover transition-transform duration-[1500ms] group-hover:scale-110"
-          style={{ minHeight: 420 }}
+          className="h-64 w-full object-cover transition-transform duration-[1500ms] group-hover:scale-110 sm:h-full sm:min-h-[420px]"
         />
-        <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent p-8">
+        <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent p-6 sm:p-8">
           <p className="font-display text-[10px] uppercase tracking-[0.4em] text-champagne-200">
             {event.day}
           </p>
@@ -182,7 +181,7 @@ function EventCard({
       </div>
 
       {/* Content */}
-      <div className={`relative ${isEven ? "" : "md:order-1"} p-10 md:col-span-7 md:p-14`}>
+      <div className={`relative ${isEven ? "" : "md:order-1"} p-6 sm:p-10 md:col-span-7 md:p-14`}>
         <div className="flex items-start justify-between">
           <div>
             <p className="font-display text-[10px] uppercase tracking-[0.4em] text-burgundy-600">
@@ -194,7 +193,7 @@ function EventCard({
             >
               {event.name}
             </h3>
-            <p className="mt-3 font-display text-lg italic text-elegantblack-700/80">
+            <p className="mt-2 font-display text-base italic text-elegantblack-700/80 sm:mt-3 sm:text-lg">
               {event.tagline}
             </p>
           </div>
@@ -204,11 +203,11 @@ function EventCard({
           />
         </div>
 
-        <p className="mt-8 max-w-lg font-display text-base leading-relaxed text-elegantblack-700/80">
+          <p className="mt-6 max-w-lg font-display text-base leading-relaxed text-elegantblack-700/80 sm:mt-8">
           {event.description}
         </p>
 
-        <div className="mt-10 grid grid-cols-2 gap-6 border-t border-champagne-500/20 pt-8 md:grid-cols-3">
+        <div className="mt-8 grid grid-cols-2 gap-x-4 gap-y-6 border-t border-champagne-500/20 pt-6 sm:mt-10 sm:gap-6 sm:pt-8 md:grid-cols-3">
           <Info label="When" value={event.time} icon={Clock} />
           <Info label="Dress" value={event.attire} icon={Sparkles} />
           <Info label="Venue" value={VENUE.name} icon={MapPin} />

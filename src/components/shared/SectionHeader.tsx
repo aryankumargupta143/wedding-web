@@ -43,7 +43,7 @@ export default function SectionHeader({
         animate={inView ? { opacity: 1, y: 0 } : {}}
         transition={{ duration: 0.7, ease: [0.23, 1, 0.32, 1] }}
         className={cn(
-          "font-display text-[11px] uppercase tracking-[0.5em]",
+          "font-display text-[10px] uppercase tracking-[0.3em] sm:text-[11px] sm:tracking-[0.5em]",
           eyebrowColor
         )}
       >
@@ -56,7 +56,9 @@ export default function SectionHeader({
         transition={{ duration: 1, delay: 0.15, ease: [0.23, 1, 0.32, 1] }}
         className={cn(
           "mt-3 font-romantic leading-[0.95] text-gradient-gold",
-          align === "center" ? "text-6xl md:text-8xl" : "text-5xl md:text-7xl",
+          align === "center"
+            ? "text-4xl sm:text-6xl md:text-8xl"
+            : "text-3xl sm:text-5xl md:text-7xl",
           textColor
         )}
       >

@@ -18,7 +18,7 @@ export default function Footer() {
             <p className="font-display text-[11px] uppercase tracking-[0.5em] text-champagne-300">
               A Royal Celebration
             </p>
-            <p className="mt-3 font-romantic text-7xl text-champagne-200 md:text-8xl">
+            <p className="mt-3 font-romantic text-6xl text-champagne-200 sm:text-7xl md:text-8xl">
               {COUPLE.monogram}
             </p>
             <p className="mt-6 max-w-md font-display text-base italic leading-relaxed text-champagne-100/80">
@@ -82,14 +82,14 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={16} className="text-champagne-300" />
-                <span>celebrate@aroyalcelebration.com</span>
+                <span className="break-all">celebrate@aroyalcelebration.com</span>
               </li>
             </ul>
           </div>
         </div>
 
         <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-champagne-300/15 pt-8 md:flex-row">
-          <p className="font-display text-xs uppercase tracking-[0.3em] text-champagne-100/50">
+          <p className="text-center font-display text-xs uppercase tracking-[0.3em] text-champagne-100/50">
             © 2026 {COUPLE.bride.full} & {COUPLE.groom.full}. All ceremonies reserved.
           </p>
           <p className="font-romantic text-2xl text-champagne-300/70">

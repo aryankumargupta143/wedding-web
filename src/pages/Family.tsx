@@ -79,7 +79,7 @@ export default function Family() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1 }}
-            className="glass mt-14 rounded-[2.5rem] bg-white p-10 md:p-14"
+            className="glass mt-14 rounded-3xl bg-white p-6 sm:rounded-[2.5rem] sm:p-10 md:p-14"
             style={{
               boxShadow:
                 "0 30px 80px -30px rgba(77,18,35,0.25), inset 0 1px 0 rgba(255,255,255,0.7)",

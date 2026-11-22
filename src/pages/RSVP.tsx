@@ -132,7 +132,7 @@ export default function RSVP() {
               transition={{ duration: 1 }}
               viewport={{ once: true }}
               onSubmit={onSubmit}
-              className="glass mt-16 mx-auto max-w-4xl rounded-[2.5rem] bg-white p-8 md:p-14"
+              className="glass mt-16 mx-auto max-w-4xl rounded-3xl bg-white p-6 sm:rounded-[2.5rem] sm:p-8 md:p-14"
               style={{
                 boxShadow:
                   "0 30px 80px -30px rgba(77,18,35,0.3), inset 0 1px 0 rgba(255,255,255,0.7)",
@@ -420,7 +420,7 @@ function SuccessPanel({
       initial={{ opacity: 0, y: 30 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.9 }}
-      className="relative mx-auto max-w-3xl overflow-hidden rounded-[2.5rem] bg-gradient-to-br from-burgundy-700 via-burgundy-800 to-elegantblack-900 p-12 text-center text-champagne-100 md:p-16"
+      className="relative mx-auto max-w-3xl overflow-hidden rounded-3xl bg-gradient-to-br from-burgundy-700 via-burgundy-800 to-elegantblack-900 p-7 text-center text-champagne-100 sm:rounded-[2.5rem] sm:p-12 md:p-16"
       style={{
         boxShadow:
           "0 30px 80px -20px rgba(77,18,35,0.6), inset 0 1px 0 rgba(245,230,200,0.15)",
@@ -445,7 +445,7 @@ function SuccessPanel({
       <p className="relative mt-8 font-display text-[11px] uppercase tracking-[0.5em] text-champagne-300">
         Namaste · शुभ विवाह
       </p>
-      <h3 className="relative mt-3 font-romantic text-7xl md:text-8xl">
+      <h3 className="relative mt-3 font-romantic text-5xl sm:text-7xl md:text-8xl">
         Thank you
       </h3>
       <p className="relative mx-auto mt-4 max-w-xl font-display text-base italic leading-relaxed text-champagne-100/85">
