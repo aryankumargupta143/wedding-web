@@ -64,7 +64,7 @@ export default function Family() {
         eyebrow="Roots & Wings"
         title="Our Family"
         subtitle="Two families, woven together by love, tradition, and a shared excitement for what comes next."
-        image="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=2400&q=80"
+        image="/images/wedding/generated/couple/couple-romantic-04.webp"
       />
 
       {/* Letter to family */}

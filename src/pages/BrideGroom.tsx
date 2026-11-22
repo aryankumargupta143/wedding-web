@@ -9,9 +9,9 @@ const PROFILES = [
     key: "bride",
     data: COUPLE.bride,
     portrait:
-      "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80",
+      "/images/wedding/generated/bride/bride-portrait-01.webp",
     detail:
-      "https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=1200&q=80",
+      "/images/wedding/generated/traditional/bride-traditional-01.webp",
     accent: ["#c97f6a", "#f0b8a9"],
     signature: "R",
     partner: COUPLE.groom.first,
@@ -22,9 +22,9 @@ const PROFILES = [
     key: "groom",
     data: COUPLE.groom,
     portrait:
-      "https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=900&q=80",
+      "/images/wedding/generated/groom/groom-portrait-01.webp",
     detail:
-      "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1200&q=80",
+      "/images/wedding/generated/groom/groom-formal-01.webp",
     accent: ["#6d1f33", "#a8425a"],
     signature: "A",
     partner: COUPLE.bride.first,
@@ -43,7 +43,7 @@ export default function BrideGroom() {
         eyebrow="The Couple"
         title="Bride & Groom"
         subtitle="Two hearts, two stories, one beautiful forever."
-        image="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=2400&q=80"
+        image="/images/wedding/generated/traditional/couple-royal-01.webp"
       />
 
       <div className="space-y-32 bg-ivory-100 pb-32 pt-12 md:space-y-44">

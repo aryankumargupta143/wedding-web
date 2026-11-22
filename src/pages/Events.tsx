@@ -57,7 +57,7 @@ const EVENTS = [
     description:
       "As dusk falls over Lake Pichola, Ashu & Nibhi will exchange garlands, walk seven rounds around the sacred fire, and bind their lives together in the presence of Agni, family, and forever. The reception follows under a canopy of a thousand lights.",
     image:
-      "https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=1400&q=80",
+      "/images/wedding/generated/traditional/couple-mandap-01.webp",
     accent: "from-burgundy-600 to-elegantblack-900",
     palette: "burgundy",
   },
@@ -73,7 +73,7 @@ export default function Events() {
         eyebrow="The Celebration"
         title="Events"
         subtitle="Four days of ceremonies, each rich with tradition, music, and the warmth of two families becoming one."
-        image="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=2400&q=80"
+        image="/images/wedding/generated/traditional/couple-royal-01.webp"
       />
 
       <section className="relative overflow-hidden bg-ivory-100 py-32">

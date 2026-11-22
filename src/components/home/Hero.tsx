@@ -34,7 +34,7 @@ export default function Hero() {
         className="absolute inset-0"
       >
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_30%,rgba(168,93,73,0.35),transparent_55%),radial-gradient(circle_at_85%_25%,rgba(217,184,122,0.32),transparent_55%),radial-gradient(circle_at_55%_85%,rgba(77,18,35,0.55),transparent_50%)]" />
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1583939003579-730e3918a45a?ixlib=rb-4.0.3&auto=format&fit=crop&w=2400&q=80')] bg-cover bg-center opacity-30 mix-blend-soft-light" />
+        <div className="absolute inset-0 bg-[url('/images/wedding/generated/couple/couple-sunset-01.webp')] bg-cover bg-center opacity-40 mix-blend-soft-light" />
       </motion.div>
 
       {/* Layer 2: Indian wedding silhouettes */}

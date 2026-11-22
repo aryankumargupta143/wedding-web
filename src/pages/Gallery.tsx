@@ -12,21 +12,19 @@ interface GalleryItem {
 }
 
 const GALLERY_ITEMS: GalleryItem[] = [
-  { src: "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1400&q=80", alt: "Couple walking", span: "wide", category: "Couple" },
-  { src: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1400&q=80", alt: "Wedding details", category: "Details" },
-  { src: "https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=1400&q=80", alt: "The groom's portrait", span: "tall", category: "Portraits" },
-  { src: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=80", alt: "The bride's portrait", span: "tall", category: "Portraits" },
-  { src: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=80", alt: "Sangeet celebration", span: "wide", category: "Ceremonies" },
-  { src: "https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1400&q=80", alt: "Candid moment", category: "Candid" },
-  { src: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1400&q=80", alt: "The proposal", category: "Couple" },
-  { src: "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1400&q=80", alt: "Wedding altar", span: "wide", category: "Ceremonies" },
-  { src: "https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1400&q=80", alt: "Celebration", category: "Ceremonies" },
-  { src: "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1400&q=80", alt: "Mehndi art", category: "Details" },
-  { src: "https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?auto=format&fit=crop&w=1400&q=80", alt: "Haldi ceremony", category: "Ceremonies" },
-  { src: "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=1400&q=80", alt: "Letters", category: "Couple" },
-  { src: "https://images.unsplash.com/photo-1583939419290-ca7a04f20c0a?auto=format&fit=crop&w=1400&q=80", alt: "Detail shot", category: "Details" },
-  { src: "https://images.unsplash.com/photo-1606490195796-303dbc3a4643?auto=format&fit=crop&w=1400&q=80", alt: "Bouquet", category: "Details" },
-  { src: "https://images.unsplash.com/photo-1494774157365-9e04c6720e47?auto=format&fit=crop&w=1400&q=80", alt: "Bride laughing", category: "Portraits" },
+  { src: "/images/wedding/generated/couple/couple-sunset-01.webp", alt: "Rooftop sunset over Udaipur", span: "wide", category: "Couple" },
+  { src: "/images/wedding/generated/pre-wedding/couple-lake-01.webp", alt: "Sunset by Lake Pichola", span: "wide", category: "Couple" },
+  { src: "/images/wedding/generated/groom/groom-portrait-01.webp", alt: "Ashu's royal portrait", span: "tall", category: "Portraits" },
+  { src: "/images/wedding/generated/bride/bride-portrait-01.webp", alt: "Nibhi's bridal portrait", span: "tall", category: "Portraits" },
+  { src: "/images/wedding/generated/traditional/couple-mandap-01.webp", alt: "Saat phere at the mandap", span: "wide", category: "Ceremonies" },
+  { src: "/images/wedding/generated/pre-wedding/couple-garden-01.webp", alt: "Stroll in palace gardens", category: "Candid" },
+  { src: "/images/wedding/generated/couple/couple-romantic-04.webp", alt: "Lantern terrace portrait", span: "tall", category: "Couple" },
+  { src: "/images/wedding/generated/traditional/couple-royal-01.webp", alt: "Royal palace balcony", span: "wide", category: "Ceremonies" },
+  { src: "/images/wedding/generated/traditional/bride-traditional-01.webp", alt: "Traditional red bridal lehenga", span: "tall", category: "Portraits" },
+  { src: "/images/wedding/generated/groom/groom-formal-01.webp", alt: "Ashu in evening tuxedo", span: "tall", category: "Portraits" },
+  { src: "/images/wedding/generated/couple/couple-romantic-05.webp", alt: "Tender moment", span: "tall", category: "Couple" },
+  { src: "/images/wedding/generated/couple/couple-romantic-01.webp", alt: "Courtyard golden hour", category: "Couple" },
+  { src: "/images/wedding/generated/pre-wedding/couple-black-01.webp", alt: "Editorial in black couture", span: "tall", category: "Candid" },
 ];
 
 const CATEGORIES = ["All", "Couple", "Ceremonies", "Portraits", "Details", "Candid"];
@@ -68,7 +66,7 @@ export default function Gallery() {
         eyebrow="A Glimpse"
         title="The Gallery"
         subtitle="Captured by friends, family, and a few stolen moments."
-        image="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=2400&q=80"
+        image="/images/wedding/generated/couple/couple-sunset-01.webp"
       />
 
       <section className="relative bg-ivory-100 py-32">

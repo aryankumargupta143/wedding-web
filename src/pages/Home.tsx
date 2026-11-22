@@ -121,7 +121,7 @@ function IntroSection() {
                 }}
               >
                 <img
-                  src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=900&q=80"
+                  src="/images/wedding/generated/pre-wedding/couple-garden-01.webp"
                   alt="Couple walking"
                   loading="lazy"
                   className="h-72 w-full object-cover transition-transform duration-[1200ms] hover:scale-110 md:h-96"
@@ -139,7 +139,7 @@ function IntroSection() {
                 }}
               >
                 <img
-                  src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=900&q=80"
+                  src="/images/wedding/generated/traditional/bride-traditional-01.webp"
                   alt="Wedding details"
                   loading="lazy"
                   className="h-80 w-full object-cover transition-transform duration-[1200ms] hover:scale-110 md:h-[28rem]"
@@ -210,7 +210,7 @@ function CouplePreview() {
               name: COUPLE.bride.first,
               role: COUPLE.bride.title,
               image:
-                "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80",
+                "/images/wedding/generated/bride/bride-portrait-01.webp",
               accent: "from-rosegold-400/30 to-burgundy-500/30",
               side: "left",
             },
@@ -218,7 +218,7 @@ function CouplePreview() {
               name: COUPLE.groom.first,
               role: COUPLE.groom.title,
               image:
-                "https://images.unsplash.com/photo-1606216794074-735e91aa2c92?auto=format&fit=crop&w=900&q=80",
+                "/images/wedding/generated/groom/groom-portrait-01.webp",
               accent: "from-champagne-500/40 to-burgundy-600/30",
               side: "right",
             },
@@ -275,7 +275,7 @@ function RSVPSection() {
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-burgundy-800 via-burgundy-700 to-elegantblack-900 py-32 text-champagne-100">
       <div className="pointer-events-none absolute inset-0 opacity-30 mix-blend-screen">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=1600&q=80')] bg-cover bg-center" />
+        <div className="absolute inset-0 bg-[url('/images/wedding/generated/traditional/couple-mandap-01.webp')] bg-cover bg-center" />
       </div>
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-elegantblack-900/80 via-burgundy-800/60 to-transparent" />
 

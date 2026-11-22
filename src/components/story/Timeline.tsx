@@ -9,7 +9,7 @@ const STORY = [
     place: "Le Marais, Paris",
     copy: "On a rain-soaked Sunday, Ashu spilled an entire cappuccino on Nibhi's sketchbook. She forgave him only after he agreed to sit for three hours while she sketched his sheepish smile.",
     image:
-      "https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=900&q=80",
+      "/images/wedding/generated/couple/couple-romantic-01.webp",
   },
   {
     year: "2019",
@@ -17,7 +17,7 @@ const STORY = [
     place: "Mumbai ⇄ New York",
     copy: "Twelve time zones, 7,800 miles, 173 handwritten letters. Some love stories are told in postcards, others in the quiet patience of waiting.",
     image:
-      "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=80",
+      "/images/wedding/generated/couple/couple-romantic-04.webp",
   },
   {
     year: "2021",
@@ -25,7 +25,7 @@ const STORY = [
     place: "Jodhpur, Rajasthan",
     copy: "Under a canopy of marigolds at the Mehrangarh Fort, Ashu got down on one knee as a thousand diyas flickered in the wind. Nibhi said yes before he could finish the question.",
     image:
-      "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80",
+      "/images/wedding/generated/couple/couple-romantic-05.webp",
   },
   {
     year: "2024",
@@ -33,7 +33,7 @@ const STORY = [
     place: "Bandra, Mumbai",
     copy: "A tiny apartment filled with books, plants, and the smell of fresh chai. They adopted a kitten named Ladoo and learned that home is simply wherever the other is.",
     image:
-      "https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80",
+      "/images/wedding/generated/pre-wedding/couple-garden-01.webp",
   },
   {
     year: "2026",
@@ -41,7 +41,7 @@ const STORY = [
     place: "Udaipur, Rajasthan",
     copy: "Surrounded by family, friends, and a thousand years of tradition — Ashu & Nibhi will finally become one story, written in gold.",
     image:
-      "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=80",
+      "/images/wedding/generated/traditional/couple-mandap-01.webp",
   },
 ];
 

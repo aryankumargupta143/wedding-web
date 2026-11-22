@@ -15,7 +15,7 @@ export default function OurStory() {
         eyebrow="The Beginning"
         title="Our Story"
         subtitle="A tale of two strangers who met by accident, loved by choice, and chose each other every day since."
-        image="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=2400&q=80"
+        image="/images/wedding/generated/pre-wedding/couple-lake-01.webp"
       />
 
       {/* Love letter */}
